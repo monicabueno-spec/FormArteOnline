@@ -1,0 +1,481 @@
+/* style-responsive.css: Estilos responsivos del proyecto FormArteOnline */
+
+/* ========================================
+   1. RESET Y ESTILOS BASE
+   ======================================== */
+* {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* ========================================
+   2. HEADER Y NAVEGACIÓN
+   ======================================== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 16px 24px;
+  background-color: #0056b3;
+  color: white;
+}
+
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  width: 140px;
+  max-width: 30%;
+  height: auto;
+}
+
+nav ul {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+nav ul li {
+  display: block;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a.activo,
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* ========================================
+   3. MAIN Y SECCIONES
+   ======================================== */
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+section {
+  margin-bottom: 30px;
+}
+
+section img {
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+/* ========================================
+   4. SECCIÓN HERO
+   ======================================== */
+.hero-contenido {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.hero-texto {
+  flex: 1 1 480px;
+  min-width: 280px;
+}
+
+.hero-texto h2 {
+  font-size: 2em;
+  color: #0056b3;
+  margin-bottom: 15px;
+}
+
+.hero-texto p {
+  font-size: 1.1em;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.hero-imagen {
+  flex: 1 1 380px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-imagen img {
+  width: 100%;
+  max-width: 450px;
+  height: auto;
+  border-radius: 10px;
+}
+
+/* ========================================
+   5. BOTONES
+   ======================================== */
+.btn-primario {
+  display: inline-block;
+  background-color: #0056b3;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+.btn-primario:hover {
+  background-color: #003f80;
+}
+
+button {
+  margin-top: 15px;
+  background-color: #0056b3;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #003f80;
+}
+
+/* ========================================
+   6. FORMULARIOS
+   ======================================== */
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+form label {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 5px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+.form-row {
+  display: flex;
+  gap: 12px;
+  width: 100%;
+}
+
+.form-field {
+  flex: 1 1 0;
+}
+
+/* ========================================
+   7. LISTAS Y VALORES
+   ======================================== */
+.lista-cursos {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.lista-cursos li {
+  list-style: none;
+  flex: 1 1 240px;
+  max-width: 320px;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  background: #f0f4ff;
+  border-left: 4px solid #0056b3;
+  border-radius: 6px;
+  margin: 0;
+}
+
+.valores {
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.valores ul {
+  list-style: none;
+  padding: 0;
+}
+
+.valores li {
+  background: #f0f4ff;
+  border-left: 4px solid #0056b3;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+}
+
+.grid-valores {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+  margin: 0 auto;
+  max-width: 900px;
+}
+
+.valor {
+  list-style: none;
+  flex: 1 1 200px;
+  max-width: 250px;
+  box-sizing: border-box;
+  padding: 12px 15px;
+  background: #f0f4ff;
+  border-left: 4px solid #0056b3;
+  border-radius: 6px;
+  margin: 0;
+  font-weight: bold;
+}
+
+/* ========================================
+   8. SECCIÓN NOSOTROS
+   ======================================== */
+.sobre-nosotros {
+  text-align: left;
+  max-width: 1000px;
+  margin: 0 auto 50px auto;
+}
+
+.contenido-nosotros {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 20px;
+}
+
+.texto-nosotros {
+  flex: 1 1 55%;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.imagen-nosotros {
+  flex: 1 1 40%;
+  text-align: center;
+}
+
+.imagen-nosotros img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* ========================================
+   9. SECCIÓN EQUIPO (CONOCENOS)
+   ======================================== */
+.hero {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.hero h2 {
+  font-size: 1.8em;
+  color: #0056b3;
+  margin-bottom: 15px;
+}
+
+.equipo {
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.grid-equipo {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.card-persona {
+  flex: 1 1 240px;
+  max-width: 200px;
+  background: #fff;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  padding: 15px;
+}
+
+.foto-equipo {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card-persona h4 {
+  color: #0056b3;
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+
+.rol {
+  color: #666;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.mini-datos {
+  list-style: none;
+  padding: 0;
+  margin: 10px 0 0 0;
+  font-size: 0.9em;
+  color: #555;
+}
+
+.mini-datos li {
+  margin: 5px 0;
+}
+
+/* ========================================
+   10. FOOTER
+   ======================================== */
+footer {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 15px 20px;
+  background-color: #222;
+  color: white;
+  font-size: 0.9em;
+}
+
+/* ========================================
+   11. MEDIA QUERIES - RESPONSIVIDAD
+   ======================================== */
+@media (max-width: 720px) {
+  header {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  nav ul {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 700px) {
+  .form-row {
+    flex-direction: column;
+  }
+
+  .hero-contenido {
+    flex-direction: column;
+  }
+
+  .grid-equipo {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .card-persona {
+    width: 100%;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  footer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .contenido-nosotros {
+    flex-direction: column;
+  }
+
+  .texto-nosotros {
+    flex: 1 1 100%;
+  }
+
+  .imagen-nosotros {
+    flex: 1 1 100%;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo {
+    width: 100px;
+    max-width: 40%;
+  }
+
+  .header-brand h1 {
+    font-size: 1.1rem;
+    margin: 0;
+  }
+
+  nav ul {
+    gap: 8px;
+    justify-content: center;
+  }
+
+  .hero-texto h2 {
+    font-size: 1.4rem;
+  }
+
+  .hero-texto p {
+    font-size: 1rem;
+  }
+
+  .imagen-nosotros img,
+  .hero-imagen img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  .grid-valores {
+    flex-direction: column;
+  }
+
+  .valor {
+    flex: 1 1 100%;
+  }
+
+  .lista-cursos li {
+    flex: 1 1 100%;
+    max-width: 100%;
+  }
+}
